@@ -1,0 +1,52 @@
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Python / PyTorch extension caches
+__pycache__/
+*.pyc
+*.pyo
+.venv*/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# CMake / Ninja / C++ / CUDA build outputs (macOS & Windows)
+build/
+build-*/
+out/
+work/
+.cache/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+.ninja_deps
+.ninja_log
+Makefile
+compile_commands.json
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.pyd
+*.exp
+*.exe
+*.pdb
+*.ilk
+*.idb
+
+# Simulation waveforms & runtime traces
+*.vcd
+*.vvp
+*.pftrace
+sim_trace_*.json
+trace*.json

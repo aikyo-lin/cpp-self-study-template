@@ -1,0 +1,44 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CMake: Configure Debug (Mac/Starter)",
+      "type": "shell",
+      "command": "cmake -S 实战工程 -B 实战工程/build/debug -G Ninja -DCMAKE_BUILD_TYPE=Debug",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "build"
+    },
+    {
+      "label": "CMake: Build & Run CTest (Debug)",
+      "type": "shell",
+      "command": "cmake --build 实战工程/build/debug && ctest --test-dir 实战工程/build/debug --output-on-failure",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "CMake: Build & Run CTest (ASan + UBSan)",
+      "type": "shell",
+      "command": "cmake -S 实战工程 -B 实战工程/build/asan -G Ninja -DCMAKE_BUILD_TYPE=Debug -DACCEL_ENABLE_SANITIZERS=ON && cmake --build 实战工程/build/asan && ctest --test-dir 实战工程/build/asan --output-on-failure",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "test"
+    },
+    {
+      "label": "CMake: Build Release Benchmarks",
+      "type": "shell",
+      "command": "cmake -S 实战工程 -B 实战工程/build/release -G Ninja -DCMAKE_BUILD_TYPE=Release && cmake --build 实战工程/build/release",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "build"
+    }
+  ]
+}

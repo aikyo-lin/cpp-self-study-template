@@ -1,0 +1,19 @@
+{
+  "C_Cpp.default.cppStandard": "c++20",
+  "C_Cpp.default.cStandard": "c17",
+  "files.exclude": {
+    ".vscode": true,
+    ".clang-format": true,
+    ".gitignore": true,
+    "**/__pycache__": true
+  },
+  "cmake.sourceDirectory": "${workspaceFolder}/实战工程",
+  "workbench.editorAssociations": {
+    "*.md": "vscode.markdown.preview.editor"
+  },
+  "markdown.math.enabled": true,
+  "markdown.preview.openMarkdownLinks": "inPreview",
+  "markdown.preview.doubleClickToSwitchToEditor": false,
+  "markdown.preview.fontSize": 15,
+  "markdown.preview.lineHeight": 1.65
+}
